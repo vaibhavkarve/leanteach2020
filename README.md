@@ -1,4 +1,12 @@
 # LeanTeach2020 #
+
+> [!IMPORTANT]
+> **This project has moved to
+> [vaibhavkarve/axiomatic-geometry](https://github.com/vaibhavkarve/axiomatic-geometry).**
+>
+> It is now maintained there by [Vaibhav Karve](https://github.com/vaibhavkarve).
+> This repository is no longer maintained. Please use the new repository for
+> the latest code, issues and pull requests.
 *Summer 2020 Illinois Geometry Lab (University of Illinois at Urbana-Champaign) + Uni-High research project*
 
 Interactive theorem proving in Lean : teaching mathematics to a computer
